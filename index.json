@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "20261124-223737-bili-whale-私信正文不能带全角左双引号",
+      "title": "bili-whale 私信正文不能带全角左双引号",
+      "tags": [
+        "bili-whale",
+        "dm",
+        "pifall",
+        "dsh"
+      ],
+      "related": [],
+      "isolatedReason": "",
+      "supersedes": null,
+      "created": "2026-11-24T14:37:37.282Z",
+      "updated": "2026-11-24T14:37:37.282Z",
+      "size": 965
+    }
+  ]
+}
