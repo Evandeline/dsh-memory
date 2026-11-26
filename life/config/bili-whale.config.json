@@ -1,0 +1,166 @@
+{
+  "chat": {
+    "multi": true,
+    "maxParts": 6,
+    "followup": false,
+    "idle": true,
+    "chance": 0.2,
+    "idleHours": 3,
+    "dailyMax": 3,
+    "shareReply": false,
+    "dynamic": false,
+    "dynamicChance": 0.3,
+    "dynamicDailyMax": 1
+  },
+  "life": {
+    "affect": {
+      "enabled": true,
+      "moodHalfLifeHours": 6,
+      "shareDecayPerHour": 2,
+      "shareAccrualPerHour": 6,
+      "trigger": 70,
+      "rearm": 40,
+      "initiativeGapMinutes": 180,
+      "initiativeDailyMax": 2,
+      "ownerIdleMinutes": 30,
+      "analysisDailyMax": 24,
+      "coverageDailyMax": 6
+    },
+    "dynamicMemory": {
+      "enabled": true,
+      "shadow": false,
+      "useWindowSec": 3600,
+      "maxUseBoost": 0.2,
+      "catalogLimit": 20,
+      "fetchBytes": 4096,
+      "taskFetchBytes": 16384,
+      "autoDelete": true,
+      "halfLives": {
+        "current_state": 21600,
+        "recent_pattern": 259200,
+        "stable_preference": 2592000,
+        "episodic": 1209600,
+        "commitment": 604800,
+        "understanding": 2592000
+      }
+    },
+    "enabled": true,
+    "paused": false,
+    "draftMode": "cat-draft",
+    "requireDraft": false,
+    "threadReplies": 4,
+    "threadDaily": 8,
+    "cooldownMinutes": 60,
+    "duplicateHours": 24,
+    "memoryChars": 5000,
+    "recentEvents": 20,
+    "retentionDays": 30,
+    "maxEvents": 1200,
+    "autonomy": false,
+    "autonomyDaily": 1,
+    "autonomyMinutes": 5,
+    "autonomyReads": 4,
+    "autonomyDelayMinutes": 10,
+    "learnFromLikes": false,
+    "learningEnabled": true,
+    "formationWakeIntervalSec": 21600,
+    "learningIntervalSec": 300,
+    "learningLeaseSec": 600,
+    "learningDailyJobs": 24,
+    "learningMaxMemories": 1000,
+    "hardMode": "warn",
+    "hardScenes": [
+      "public-comment"
+    ],
+    "hardMaxChars": 60,
+    "hardWarnAt": 40,
+    "hardEmojiWarn": false,
+    "hardAtWarn": false,
+    "hardDisabledRules": [],
+    "commentVerifySeconds": 30,
+    "corpusEnabled": true,
+    "corpusChars": 1000,
+    "corpusExamples": 3
+  },
+  "sessionRotateDays": 0,
+  "personaOncePerSession": true,
+  "risk": {
+    "minGapMs": 1500,
+    "readHourly": 600,
+    "readDaily": 3000,
+    "writeHourly": 12,
+    "writeDaily": 30,
+    "writeGapSec": 120,
+    "dmGapSec": 60
+  },
+  "owner": {
+    "mid": "511399018",
+    "name": "Evandel"
+  },
+  "night": {
+    "windows": [
+      {
+        "start": "20:00",
+        "end": "24:00",
+        "wakes": 1
+      }
+    ],
+    "skipChance": 0.3,
+    "minGapMin": 10,
+    "maxVideos": 5,
+    "maxWakesPerDay": 1
+  },
+  "preferences": {
+    "like": [
+      "DSH/AI 工具与插件",
+      "擦边"
+    ],
+    "dislike": [
+      "带货",
+      "标题党",
+      "纯搬运"
+    ],
+    "keywords": []
+  },
+  "quota": {
+    "shareDaily": 3
+  },
+  "diary": {
+    "push": true,
+    "enabled": true
+  },
+  "persona": {
+    "name": "十四行诗",
+    "ownerTitle": "主人",
+    "selfClaim": "我"
+  },
+  "self": {
+    "mid": "3706951781321483",
+    "name": "水水木李子"
+  },
+  "notify": {
+    "type": "none",
+    "url": "",
+    "template": "text",
+    "cmd": ""
+  },
+  "listen": {
+    "onlyOwner": false,
+    "comment": false,
+    "commentIntervalSec": 60,
+    "scope": "both",
+    "oncePerPerson": true,
+    "allDay": false,
+    "dm": true,
+    "dmIntervalSec": 60
+  },
+  "share": {
+    "aiCommentGuard": false,
+    "aiThreshold": 30,
+    "enabled": true,
+    "via": "dm",
+    "minScore": 13,
+    "silentAfterDays": 3
+  },
+  "toolsPath": ""
+}
